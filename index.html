@@ -90,6 +90,9 @@
   .thumb { position: relative; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #fff; aspect-ratio: 3 / 2; }
   .thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
   .venue { position: absolute; left: 8px; top: 8px; background: var(--accent); color: #fff; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 6px; }
+  .pub-title, .pub-title a { color: var(--ink); }
+  a.pub-title, .pub-title a { display: block; text-decoration: none; }
+  a.pub-title:hover, .pub-title a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
   .pub-title { font-weight: 700; font-size: 16.5px; line-height: 1.4; color: var(--ink); }
   .pub-authors { margin-top: 6px; font-size: 14.5px; color: var(--muted); }
   .pub-authors b { color: var(--ink); }
@@ -166,11 +169,11 @@
     <section id="about">
       <h2><span data-en-only>About Me</span><span data-zh-only>个人简介</span></h2>
       <div data-en-only>
-        <p>I am a Ph.D. student at the School of Information and Communication Engineering, Beijing University of Posts and Telecommunications (BUPT), and a member of the <a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer">IntelliSensing Lab</a>. Before that, I received my bachelor&rsquo;s degree from Beijing Jiaotong University in 2024. My research focuses on <b>multimodal large models for remote sensing</b>, including optical&ndash;SAR cross-modal understanding, visual grounding and object detection, and reinforcement fine-tuning of multimodal large language models. I have published papers in <b>AAAI</b> and <i>Journal of Radars</i>.</p>
+        <p>I am a Ph.D. student at the School of Information and Communication Engineering, Beijing University of Posts and Telecommunications (BUPT), and a member of the <a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer">IntelliSensing Lab</a>. Before that, I received my B.E. degree in Communication Engineering from the School of Electronic and Information Engineering, Beijing Jiaotong University, in 2024. My research focuses on <b>multimodal large models for remote sensing</b>, including optical&ndash;SAR cross-modal understanding, visual grounding and object detection, and reinforcement fine-tuning of multimodal large language models. I have published papers in <b>AAAI</b> and <i>Journal of Radars</i>.</p>
         <p>I am open to research collaborations. Feel free to reach out via email.</p>
       </div>
       <div data-zh-only>
-        <p>我是北京邮电大学信息与通信工程学院博士研究生，<a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer">IntelliSensing 实验室</a>成员，2024 年本科毕业于北京交通大学。研究方向为<b>遥感多模态大模型</b>，主要包括光学&ndash;SAR 跨模态理解、视觉定位与目标检测，以及多模态大语言模型的强化微调。相关成果发表于 <b>AAAI</b>、《雷达学报》等。</p>
+        <p>我是北京邮电大学信息与通信工程学院博士研究生，<a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer">IntelliSensing 实验室</a>成员，2024 年本科毕业于北京交通大学电子信息工程学院通信工程专业。研究方向为<b>遥感多模态大模型</b>，主要包括光学&ndash;SAR 跨模态理解、视觉定位与目标检测，以及多模态大语言模型的强化微调。相关成果发表于 <b>AAAI</b>、《雷达学报》等。</p>
         <p>欢迎通过邮件交流合作。</p>
       </div>
       <div class="tags">
@@ -185,8 +188,8 @@
     <section id="news">
       <h2><span data-en-only>News</span><span data-zh-only>动态</span></h2>
       <ul class="news">
-        <li><span class="date">[2026-12]</span><span><span data-en-only>One paper (<a href="#ground3">Ground3</a>) has been accepted by <b>AAAI 2027</b>.</span><span data-zh-only>一篇论文（<a href="#ground3">Ground3</a>）被 <b>AAAI 2027</b> 接收。</span></span></li>
-        <li><span class="date">[2026-02]</span><span><span data-en-only>One survey paper has been published in <i>Journal of Radars</i>.</span><span data-zh-only>一篇综述论文发表于《雷达学报》。</span></span></li>
+        <li><span class="date">[2026-12]</span><span><span data-en-only>One paper (<a href="https://github.com/IntelliSensing/Ground3" target="_blank" rel="noreferrer">Ground3</a>) has been accepted by <b>AAAI 2027</b>.</span><span data-zh-only>一篇论文（<a href="https://github.com/IntelliSensing/Ground3" target="_blank" rel="noreferrer">Ground3</a>）被 <b>AAAI 2027</b> 接收。</span></span></li>
+        <li><span class="date">[2026-02]</span><span><span data-en-only><a href="https://radars.ac.cn/en/article/doi/10.12000/JR25088" target="_blank" rel="noreferrer">One survey paper</a> has been published in <i>Journal of Radars</i>.</span><span data-zh-only><a href="https://radars.ac.cn/cn/article/doi/10.12000/JR25088" target="_blank" rel="noreferrer">一篇综述论文</a>发表于《雷达学报》。</span></span></li>
       </ul>
     </section>
 
@@ -204,8 +207,8 @@
           <span class="edu-date"><span data-en-only>2024 &ndash; 2025</span><span data-zh-only>2024 &ndash; 2025</span></span>
         </li>
         <li>
-          <div class="edu-main"><b><span data-en-only>Undergraduate Student</span><span data-zh-only>本科生</span></b></div>
-          <div class="edu-sub"><span data-en-only>Beijing Jiaotong University</span><span data-zh-only>北京交通大学</span></div>
+          <div class="edu-main"><b><span data-en-only>B.E.</span><span data-zh-only>本科</span></b>, <span data-en-only>Communication Engineering</span><span data-zh-only>通信工程</span></div>
+          <div class="edu-sub"><span data-en-only>School of Electronic and Information Engineering, Beijing Jiaotong University</span><span data-zh-only>北京交通大学 电子信息工程学院</span></div>
           <span class="edu-date"><span data-en-only>2020 &ndash; 2024</span><span data-zh-only>2020 &ndash; 2024</span></span>
         </li>
       </ul>
@@ -215,9 +218,9 @@
       <h2><span data-en-only>Publications</span><span data-zh-only>论文</span></h2>
 
       <div class="pub" id="ground3">
-        <a class="thumb" href="https://intellisensing.github.io/publications/ground3/" target="_blank" rel="noreferrer"><img src="assets/ground3.jpg" alt="Ground3 teaser" loading="lazy"><span class="venue">AAAI 2027</span></a>
+        <a class="thumb" href="https://github.com/IntelliSensing/Ground3" target="_blank" rel="noreferrer"><img src="assets/ground3.jpg" alt="Ground3 teaser" loading="lazy"><span class="venue">AAAI 2027</span></a>
         <div>
-          <div class="pub-title">Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities</div>
+          <a class="pub-title" href="https://github.com/IntelliSensing/Ground3" target="_blank" rel="noreferrer">Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities</a>
           <div class="pub-authors"><b>Ruiqing Yu</b>, Jiancheng Pan, Yanxing Liu, Jiuniu Wang, Wenjia Xu</div>
           <div class="pub-venue">AAAI Conference on Artificial Intelligence (AAAI), 2027</div>
           <div class="pub-desc">
@@ -225,7 +228,6 @@
             <span data-zh-only>提出跨光学、SAR 与文本参考的多模态参考引导定位任务，构建 Ground3-Bench（6,000 条人工核验样本）与 Ground3-160K 训练集；视觉 / 文本参考下总体 F1 达 76.9 / 75.6。</span>
           </div>
           <div class="btns">
-            <a class="btn" href="https://intellisensing.github.io/publications/ground3/" target="_blank" rel="noreferrer"><span data-en-only>Project Page</span><span data-zh-only>项目主页</span></a>
             <a class="btn" href="https://github.com/IntelliSensing/Ground3" target="_blank" rel="noreferrer"><img class="mono" src="assets/icons/github.svg" alt="">GitHub</a>
             <a class="btn" href="https://huggingface.co/BenQing2002/Ground3" target="_blank" rel="noreferrer"><img src="assets/icons/huggingface.svg" alt=""><span data-en-only>Model</span><span data-zh-only>模型</span></a>
             <a class="btn" href="https://huggingface.co/datasets/BenQing2002/Ground3-Bench" target="_blank" rel="noreferrer"><img src="assets/icons/huggingface.svg" alt="">Ground3-Bench</a>
@@ -235,9 +237,9 @@
       </div>
 
       <div class="pub" id="eo-mllm-survey">
-        <a class="thumb" href="https://radars.ac.cn/cn/article/doi/10.12000/JR25088" target="_blank" rel="noreferrer"><img src="assets/eo-mllm-survey.jpg" alt="EO-MLLM timeline" loading="lazy"><span class="venue"><span data-en-only>J. Radars</span><span data-zh-only>雷达学报</span></span></a>
+        <a class="thumb" href="https://radars.ac.cn/en/article/doi/10.12000/JR25088" target="_blank" rel="noreferrer"><img src="assets/eo-mllm-survey.jpg" alt="EO-MLLM timeline" loading="lazy"><span class="venue"><span data-en-only>J. Radars</span><span data-zh-only>雷达学报</span></span></a>
         <div>
-          <div class="pub-title"><span data-en-only>A Survey on Earth Observation Multimodal Large Language Models: Framework, Core Technologies, and Future Perspectives</span><span data-zh-only>多模态对地观测大模型：架构、关键技术和未来展望</span></div>
+          <div class="pub-title"><a data-en-only href="https://radars.ac.cn/en/article/doi/10.12000/JR25088" target="_blank" rel="noreferrer">A Survey on Earth Observation Multimodal Large Language Models: Framework, Core Technologies, and Future Perspectives</a><a data-zh-only href="https://radars.ac.cn/cn/article/doi/10.12000/JR25088" target="_blank" rel="noreferrer">多模态对地观测大模型：架构、关键技术和未来展望</a></div>
           <div class="pub-authors">Wenjia Xu, <b>Ruiqing Yu</b>, Minghao Xue, Xueyi Wang, Yuanben Zhang, Zhiwei Wei, Zhe Zhang, Mugen Peng, Yirong Wu</div>
           <div class="pub-venue"><span data-en-only>Journal of Radars</span><span data-zh-only>雷达学报</span>, 2026, 15(1): 361&ndash;386</div>
           <div class="pub-desc">
