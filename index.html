@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruiqing Yu</title>
+<meta name="description" content="Ruiqing Yu (于睿卿), Ph.D. student at Beijing University of Posts and Telecommunications, working on multimodal large models for remote sensing and Earth observation.">
+<meta property="og:title" content="Ruiqing Yu (于睿卿)">
+<meta property="og:description" content="Ph.D. student at BUPT · Multimodal large models for remote sensing and Earth observation">
+<meta property="og:image" content="https://yu-ruiqing.github.io/assets/avatar.jpg">
+<link rel="icon" href="assets/avatar.jpg">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('theme');
+      if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+      var l = localStorage.getItem('lang') || ((navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en');
+      document.documentElement.setAttribute('data-lang', l);
+    } catch (e) {}
+  })();
+</script>
+<style>
+  :root {
+    --bg: #f6f8fc; --card: #ffffff; --ink: #142033; --muted: #5b6b82; --line: #e3e9f2;
+    --accent: #2f7cf6; --accent-soft: #e8f1ff; --chip: #f0f4fa; --shadow: 0 1px 2px rgba(20,32,51,.04), 0 8px 24px rgba(20,32,51,.06);
+  }
+  html.dark {
+    --bg: #0d131d; --card: #151d2a; --ink: #e6edf7; --muted: #9aa9bf; --line: #253246;
+    --accent: #6aa7ff; --accent-soft: #1b2a42; --chip: #1c2636; --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  html[data-lang="en"] [data-zh-only], html[data-lang="zh"] [data-en-only] { display: none !important; }
+
+  .topbar { position: sticky; top: 0; z-index: 10; backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px);
+    background: color-mix(in srgb, var(--bg) 82%, transparent); border-bottom: 1px solid var(--line); }
+  .topbar-inner { max-width: 1080px; margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; gap: 18px; }
+  .brand { font-weight: 700; color: var(--ink); }
+  .nav { display: flex; gap: 16px; margin-left: auto; font-size: 15px; }
+  .nav a { color: var(--muted); }
+  .nav a:hover { color: var(--accent); text-decoration: none; }
+  .toggles { display: flex; gap: 8px; }
+  .tbtn svg { display: block; margin: 0 auto; }
+  .tbtn { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; height: 32px; min-width: 32px; padding: 0 10px;
+    font: 600 13px/30px inherit; font-family: inherit; cursor: pointer; }
+  .tbtn:hover { border-color: var(--accent); color: var(--accent); }
+
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 56px; display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 32px; align-items: start; }
+  .profile { position: sticky; top: 76px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 26px 22px; box-shadow: var(--shadow); text-align: center; }
+  .avatar { width: 168px; height: 168px; border-radius: 50%; object-fit: cover; display: block; margin: 0 auto 16px; border: 4px solid var(--accent-soft); }
+  .name { margin: 0; font-size: 26px; line-height: 1.2; }
+  .name-zh { color: var(--muted); font-size: 17px; margin-top: 2px; }
+  .role { margin: 12px 0 0; font-size: 15px; color: var(--ink); }
+  .aff { margin: 4px 0 0; font-size: 14px; color: var(--muted); line-height: 1.5; }
+  .links { list-style: none; margin: 20px 0 0; padding: 18px 0 0; border-top: 1px solid var(--line); text-align: left; display: grid; gap: 8px; font-size: 14.5px; }
+  .links li { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .links a, .links span.v { overflow-wrap: anywhere; }
+  .mtag { font-size: 11.5px; color: var(--muted); border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; margin-left: 2px; white-space: nowrap; }
+  .ico { width: 18px; height: 18px; flex: none; display: inline-flex; align-items: center; justify-content: center; color: var(--muted); }
+  .ico img, .ico svg { width: 18px; height: 18px; }
+  html.dark .ico img.mono { filter: invert(1) brightness(.85); }
+
+  main section { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px 28px; box-shadow: var(--shadow); margin-bottom: 22px; scroll-margin-top: 76px; }
+  h2 { margin: 0 0 14px; font-size: 21px; display: flex; align-items: center; gap: 10px; }
+  h2::before { content: ""; width: 6px; height: 20px; border-radius: 3px; background: var(--accent); }
+  p { margin: 0 0 12px; }
+  p:last-child { margin-bottom: 0; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .tag { background: var(--chip); border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; font-size: 13.5px; color: var(--ink); }
+
+  .news { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .news li { display: grid; grid-template-columns: 76px 1fr; gap: 12px; }
+  .date { font: 600 13.5px/1.9 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--accent); }
+  .badge { display: inline-block; background: #ffe9d6; color: #b4500f; border-radius: 6px; padding: 0 7px; font-size: 12.5px; font-weight: 700; margin-right: 4px; }
+  html.dark .badge { background: #3a2716; color: #ffb27a; }
+
+  .pub > * { min-width: 0; }
+  .pub { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 20px; padding: 18px 0; border-top: 1px solid var(--line); }
+  .pub:first-of-type { border-top: 0; padding-top: 4px; }
+  .thumb { position: relative; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #fff; aspect-ratio: 3 / 2; }
+  .thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .venue { position: absolute; left: 8px; top: 8px; background: var(--accent); color: #fff; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 6px; }
+  .pub-title { font-weight: 700; font-size: 16.5px; line-height: 1.4; color: var(--ink); }
+  .pub-authors { margin-top: 6px; font-size: 14.5px; color: var(--muted); }
+  .pub-authors b { color: var(--ink); }
+  .pub-venue { margin-top: 2px; font-size: 14.5px; font-style: italic; color: var(--muted); }
+  .pub-desc { margin-top: 8px; font-size: 14.5px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--chip); color: var(--ink); border-radius: 8px; padding: 3px 10px; font-size: 13.5px; font-weight: 600; }
+  .btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+  .btn img { width: 15px; height: 15px; }
+  html.dark .btn img.mono { filter: invert(1) brightness(.85); }
+
+  .res { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+  .res th, .res td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .res th { color: var(--muted); font-weight: 600; font-size: 13.5px; }
+  .res tr:last-child td { border-bottom: 0; }
+
+  footer { max-width: 1080px; margin: 0 auto; padding: 0 20px 40px; color: var(--muted); font-size: 13.5px; text-align: center; }
+
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: minmax(0, 1fr); padding: 16px 16px 40px; gap: 16px; }
+    .profile .aff br { display: none; }
+    .profile { position: static; }
+    .nav { display: none; }
+    .toggles { margin-left: auto; }
+    main section { padding: 20px 18px; }
+    .pub { grid-template-columns: 1fr; gap: 12px; }
+    .news li { grid-template-columns: 1fr; gap: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <span class="brand"><span data-en-only>Ruiqing Yu</span><span data-zh-only>于睿卿</span></span>
+    <nav class="nav">
+      <a href="#about"><span data-en-only>About</span><span data-zh-only>简介</span></a>
+      <a href="#news"><span data-en-only>News</span><span data-zh-only>动态</span></a>
+      <a href="#publications"><span data-en-only>Publications</span><span data-zh-only>论文</span></a>
+      <a href="#resources"><span data-en-only>Open Source</span><span data-zh-only>开源</span></a>
+    </nav>
+    <div class="toggles">
+      <button class="tbtn" id="lang" type="button" aria-label="Switch language"><span data-en-only>中文</span><span data-zh-only>EN</span></button>
+      <button class="tbtn" id="theme" type="button" aria-label="Toggle dark mode"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <aside class="profile">
+    <img class="avatar" src="assets/avatar.jpg" alt="Ruiqing Yu">
+    <h1 class="name">Ruiqing Yu</h1>
+    <div class="name-zh">于睿卿</div>
+    <p class="role"><span data-en-only>Ph.D. Student (2025&ndash;)</span><span data-zh-only>博士研究生（2025 级）</span></p>
+    <p class="aff">
+      <span data-en-only>School of Information and Communication Engineering, <br>Beijing University of Posts and Telecommunications</span>
+      <span data-zh-only>北京邮电大学 <br>信息与通信工程学院</span>
+    </p>
+    <ul class="links">
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span class="v"><a href="mailto:yuruiqing@bupt.edu.cn">yuruiqing@bupt.edu.cn</a> <span class="mtag"><span data-en-only>school</span><span data-zh-only>学校</span></span></span></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span class="v"><a href="mailto:benqing.yrq@gmail.com">benqing.yrq@gmail.com</a></span></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.8 9.36V16L12 20l6.8-4v-3.64L12 16l-6.8-3.64z"/></svg></span><a href="https://scholar.google.com/citations?user=BhYvgeYAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a></li>
+      <li><span class="ico"><img class="mono" src="assets/icons/github.svg" alt=""></span><a href="https://github.com/Yu-Ruiqing" target="_blank" rel="noreferrer">GitHub</a></li>
+      <li><span class="ico"><img src="assets/icons/huggingface.svg" alt=""></span><a href="https://huggingface.co/BenQing2002" target="_blank" rel="noreferrer">Hugging Face</a></li>
+      <li><span class="ico"><img src="assets/icons/modelscope-color.svg" alt=""></span><a href="https://modelscope.cn/profile/benqing" target="_blank" rel="noreferrer">ModelScope</a></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer"><span data-en-only>IntelliSensing Lab</span><span data-zh-only>IntelliSensing 实验室</span></a></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span class="v"><span data-en-only>Beijing, China</span><span data-zh-only>中国 · 北京</span></span></li>
+    </ul>
+  </aside>
+
+  <main>
+    <section id="about">
+      <h2><span data-en-only>About Me</span><span data-zh-only>个人简介</span></h2>
+      <div data-en-only>
+        <p>I am a Ph.D. student at the School of Information and Communication Engineering, Beijing University of Posts and Telecommunications (BUPT), which I joined in 2025, and a member of the <a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer">IntelliSensing Lab</a>.</p>
+        <p>My research focuses on <b>multimodal large models for remote sensing and Earth observation</b>: teaching multimodal large language models to understand and ground objects across optical, SAR and text modalities. My recent work, <a href="#ground3">Ground3</a>, finds every matching object in optical or SAR imagery given an optical example, a SAR example, or just a category name.</p>
+      </div>
+      <div data-zh-only>
+        <p>我是北京邮电大学信息与通信工程学院 2025 级博士研究生，<a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer">IntelliSensing 实验室</a>成员。</p>
+        <p>研究方向为<b>遥感多模态对地观测大模型</b>，关注多模态大语言模型在光学、SAR 与文本模态之间的理解与目标定位。代表工作 <a href="#ground3">Ground3</a> 支持给定一个光学示例、一个 SAR 示例或者只给类别名称，在光学和 SAR 影像中找出所有同类目标。</p>
+      </div>
+      <div class="tags">
+        <span class="tag"><span data-en-only>Multimodal Large Language Models</span><span data-zh-only>多模态大语言模型</span></span>
+        <span class="tag"><span data-en-only>Remote Sensing</span><span data-zh-only>遥感</span></span>
+        <span class="tag"><span data-en-only>Earth Observation</span><span data-zh-only>对地观测</span></span>
+        <span class="tag"><span data-en-only>SAR</span><span data-zh-only>合成孔径雷达（SAR）</span></span>
+        <span class="tag"><span data-en-only>Visual Grounding &amp; Detection</span><span data-zh-only>视觉定位与检测</span></span>
+      </div>
+    </section>
+
+    <section id="news">
+      <h2><span data-en-only>News</span><span data-zh-only>动态</span></h2>
+      <ul class="news">
+        <li><span class="date">2026.12</span><span><span data-en-only>Code, model weights and data of <a href="#ground3">Ground3</a> are released on <a href="https://github.com/IntelliSensing/Ground3" target="_blank" rel="noreferrer">GitHub</a>, <a href="https://huggingface.co/BenQing2002/Ground3" target="_blank" rel="noreferrer">Hugging Face</a> and <a href="https://modelscope.cn/models/benqing/Ground3" target="_blank" rel="noreferrer">ModelScope</a>.</span><span data-zh-only><a href="#ground3">Ground3</a> 的代码、模型权重和数据已在 <a href="https://github.com/IntelliSensing/Ground3" target="_blank" rel="noreferrer">GitHub</a>、<a href="https://huggingface.co/BenQing2002/Ground3" target="_blank" rel="noreferrer">Hugging Face</a> 和 <a href="https://modelscope.cn/models/benqing/Ground3" target="_blank" rel="noreferrer">ModelScope</a> 开源。</span></span></li>
+        <li><span class="date">2026</span><span><span class="badge">AAAI</span><span data-en-only><a href="#ground3">Ground3</a> is accepted to AAAI 2027.</span><span data-zh-only><a href="#ground3">Ground3</a> 被 AAAI 2027 接收。</span></span></li>
+        <li><span class="date">2026.02</span><span><span data-en-only>Our survey on Earth observation multimodal large language models is published in <i>Journal of Radars</i>.</span><span data-zh-only>综述《多模态对地观测大模型：架构、关键技术和未来展望》发表于《雷达学报》。</span></span></li>
+        <li><span class="date">2025</span><span><span data-en-only>Started my Ph.D. at BUPT.</span><span data-zh-only>进入北京邮电大学攻读博士学位。</span></span></li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2><span data-en-only>Publications</span><span data-zh-only>论文</span></h2>
+
+      <div class="pub" id="ground3">
+        <a class="thumb" href="https://intellisensing.github.io/publications/ground3/" target="_blank" rel="noreferrer"><img src="assets/ground3.jpg" alt="Ground3 teaser" loading="lazy"><span class="venue">AAAI 2027</span></a>
+        <div>
+          <div class="pub-title">Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities</div>
+          <div class="pub-authors"><b>Ruiqing Yu</b>, Jiancheng Pan, Yanxing Liu, Jiuniu Wang, Wenjia Xu</div>
+          <div class="pub-venue">AAAI Conference on Artificial Intelligence (AAAI), 2027</div>
+          <div class="pub-desc">
+            <span data-en-only>Multimodal reference-guided grounding across optical, SAR and text references; Ground3-Bench (6,000 manually verified samples) and Ground3-160K; 76.9 / 75.6 overall F1 under visual / text references.</span>
+            <span data-zh-only>提出跨光学、SAR 与文本参考的多模态参考引导定位任务，构建 Ground3-Bench（6,000 条人工核验样本）与 Ground3-160K 训练集；视觉 / 文本参考下总体 F1 达 76.9 / 75.6。</span>
+          </div>
+          <div class="btns">
+            <a class="btn" href="https://intellisensing.github.io/publications/ground3/" target="_blank" rel="noreferrer"><span data-en-only>Project Page</span><span data-zh-only>项目主页</span></a>
+            <a class="btn" href="https://github.com/IntelliSensing/Ground3" target="_blank" rel="noreferrer"><img class="mono" src="assets/icons/github.svg" alt="">GitHub</a>
+            <a class="btn" href="https://huggingface.co/BenQing2002/Ground3" target="_blank" rel="noreferrer"><img src="assets/icons/huggingface.svg" alt=""><span data-en-only>Model</span><span data-zh-only>模型</span></a>
+            <a class="btn" href="https://huggingface.co/datasets/BenQing2002/Ground3-Bench" target="_blank" rel="noreferrer"><img src="assets/icons/huggingface.svg" alt="">Ground3-Bench</a>
+            <a class="btn" href="https://modelscope.cn/models/benqing/Ground3" target="_blank" rel="noreferrer"><img src="assets/icons/modelscope-color.svg" alt="">ModelScope</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pub" id="eo-mllm-survey">
+        <a class="thumb" href="https://radars.ac.cn/cn/article/doi/10.12000/JR25088" target="_blank" rel="noreferrer"><img src="assets/eo-mllm-survey.jpg" alt="EO-MLLM timeline" loading="lazy"><span class="venue"><span data-en-only>J. Radars</span><span data-zh-only>雷达学报</span></span></a>
+        <div>
+          <div class="pub-title"><span data-en-only>A Survey on Earth Observation Multimodal Large Language Models: Framework, Core Technologies, and Future Perspectives</span><span data-zh-only>多模态对地观测大模型：架构、关键技术和未来展望</span></div>
+          <div class="pub-authors">Wenjia Xu, <b>Ruiqing Yu</b>, Minghao Xue, Xueyi Wang, Yuanben Zhang, Zhiwei Wei, Zhe Zhang, Mugen Peng, Yirong Wu</div>
+          <div class="pub-venue"><span data-en-only>Journal of Radars</span><span data-zh-only>雷达学报</span>, 2026, 15(1): 361&ndash;386</div>
+          <div class="pub-desc">
+            <span data-en-only>A comprehensive survey of Earth observation MLLMs, covering architectures, training strategies, benchmark tasks and future research directions.</span>
+            <span data-zh-only>系统梳理多模态对地观测大模型的架构、训练策略、基准任务与未来研究方向。</span>
+          </div>
+          <div class="btns">
+            <a class="btn" href="https://radars.ac.cn/en/article/doi/10.12000/JR25088" target="_blank" rel="noreferrer"><span data-en-only>Paper</span><span data-zh-only>英文版</span></a>
+            <a class="btn" href="https://radars.ac.cn/cn/article/doi/10.12000/JR25088" target="_blank" rel="noreferrer">中文版</a>
+            <a class="btn" href="https://doi.org/10.12000/JR25088" target="_blank" rel="noreferrer">DOI</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="resources">
+      <h2><span data-en-only>Open Source</span><span data-zh-only>开源资源</span></h2>
+      <table class="res">
+        <thead><tr><th><span data-en-only>Resource</span><span data-zh-only>资源</span></th><th>Hugging Face</th><th>ModelScope</th></tr></thead>
+        <tbody>
+          <tr><td><span data-en-only>Ground3 model</span><span data-zh-only>Ground3 模型</span></td><td><a href="https://huggingface.co/BenQing2002/Ground3" target="_blank" rel="noreferrer">BenQing2002/Ground3</a></td><td><a href="https://modelscope.cn/models/benqing/Ground3" target="_blank" rel="noreferrer">benqing/Ground3</a></td></tr>
+          <tr><td>Ground3-Train</td><td><a href="https://huggingface.co/datasets/BenQing2002/Ground3-Train" target="_blank" rel="noreferrer">BenQing2002/Ground3-Train</a></td><td><a href="https://modelscope.cn/datasets/benqing/Ground3-160K" target="_blank" rel="noreferrer">benqing/Ground3-160K</a></td></tr>
+          <tr><td>Ground3-Bench</td><td><a href="https://huggingface.co/datasets/BenQing2002/Ground3-Bench" target="_blank" rel="noreferrer">BenQing2002/Ground3-Bench</a></td><td><a href="https://modelscope.cn/datasets/benqing/Ground3-Bench" target="_blank" rel="noreferrer">benqing/Ground3-Bench</a></td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</div>
+
+<footer>&copy; 2026 Ruiqing Yu · <span data-en-only>Last updated: Dec 2026</span><span data-zh-only>最后更新：2026 年 12 月</span></footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    document.getElementById('lang').addEventListener('click', function () {
+      var l = root.getAttribute('data-lang') === 'zh' ? 'en' : 'zh';
+      root.setAttribute('data-lang', l);
+      root.lang = l === 'zh' ? 'zh-CN' : 'en';
+      try { localStorage.setItem('lang', l); } catch (e) {}
+    });
+    document.getElementById('theme').addEventListener('click', function () {
+      var dark = root.classList.toggle('dark');
+      try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>
