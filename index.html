@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ruiqing Yu</title>
-<meta name="description" content="Ruiqing Yu (于睿卿), Ph.D. student at Beijing University of Posts and Telecommunications, working on multimodal large models for remote sensing and Earth observation.">
+<meta name="description" content="Ruiqing Yu (于睿卿), Ph.D. student at Beijing University of Posts and Telecommunications, working on multimodal large models for remote sensing.">
 <meta property="og:title" content="Ruiqing Yu (于睿卿)">
-<meta property="og:description" content="Ph.D. student at BUPT · Multimodal large models for remote sensing and Earth observation">
+<meta property="og:description" content="Ph.D. student at BUPT · Multimodal large models for remote sensing">
 <meta property="og:image" content="https://yu-ruiqing.github.io/assets/avatar.jpg">
 <link rel="icon" href="assets/avatar.jpg">
 <script>
@@ -75,7 +75,11 @@
   .tag { background: var(--chip); border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; font-size: 13.5px; color: var(--ink); }
 
   .news { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-  .news li { display: grid; grid-template-columns: 76px 1fr; gap: 12px; }
+  .news li { display: grid; grid-template-columns: 86px 1fr; gap: 12px; }
+  .edu { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .edu li { position: relative; padding: 0 150px 0 18px; border-left: 3px solid var(--accent-soft); }
+  .edu-sub { color: var(--muted); font-size: 14.5px; }
+  .edu-date { position: absolute; right: 0; top: 0; font: 600 13.5px/1.9 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--accent); }
   .date { font: 600 13.5px/1.9 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--accent); }
   .badge { display: inline-block; background: #ffe9d6; color: #b4500f; border-radius: 6px; padding: 0 7px; font-size: 12.5px; font-weight: 700; margin-right: 4px; }
   html.dark .badge { background: #3a2716; color: #ffb27a; }
@@ -113,6 +117,8 @@
     main section { padding: 20px 18px; }
     .pub { grid-template-columns: 1fr; gap: 12px; }
     .news li { grid-template-columns: 1fr; gap: 0; }
+    .edu li { padding-right: 0; }
+    .edu-date { position: static; display: block; }
   }
 </style>
 </head>
@@ -123,6 +129,7 @@
     <nav class="nav">
       <a href="#about"><span data-en-only>About</span><span data-zh-only>简介</span></a>
       <a href="#news"><span data-en-only>News</span><span data-zh-only>动态</span></a>
+      <a href="#education"><span data-en-only>Education</span><span data-zh-only>教育</span></a>
       <a href="#publications"><span data-en-only>Publications</span><span data-zh-only>论文</span></a>
       <a href="#resources"><span data-en-only>Open Source</span><span data-zh-only>开源</span></a>
     </nav>
@@ -159,17 +166,16 @@
     <section id="about">
       <h2><span data-en-only>About Me</span><span data-zh-only>个人简介</span></h2>
       <div data-en-only>
-        <p>I am a Ph.D. student at the School of Information and Communication Engineering, Beijing University of Posts and Telecommunications (BUPT), and a member of the <a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer">IntelliSensing Lab</a>. I joined BUPT as a master's student in September 2024 and transferred to the Ph.D. program in September 2025.</p>
-        <p>My research focuses on <b>multimodal large models for remote sensing and Earth observation</b>: teaching multimodal large language models to understand and ground objects across optical, SAR and text modalities. My recent work, <a href="#ground3">Ground3</a>, finds every matching object in optical or SAR imagery given an optical example, a SAR example, or just a category name.</p>
+        <p>I am a Ph.D. student at the School of Information and Communication Engineering, Beijing University of Posts and Telecommunications (BUPT), and a member of the <a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer">IntelliSensing Lab</a>.</p>
+        <p>My research focuses on <b>multimodal large models for remote sensing</b>: teaching multimodal large language models to understand and ground objects across optical, SAR and text modalities. My recent work, <a href="#ground3">Ground3</a>, finds every matching object in optical or SAR imagery given an optical example, a SAR example, or just a category name.</p>
       </div>
       <div data-zh-only>
-        <p>我是北京邮电大学信息与通信工程学院博士研究生，<a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer">IntelliSensing 实验室</a>成员。2024 年 9 月进入北邮攻读硕士学位，2025 年 9 月转为博士研究生。</p>
-        <p>研究方向为<b>遥感多模态对地观测大模型</b>，关注多模态大语言模型在光学、SAR 与文本模态之间的理解与目标定位。代表工作 <a href="#ground3">Ground3</a> 支持给定一个光学示例、一个 SAR 示例或者只给类别名称，在光学和 SAR 影像中找出所有同类目标。</p>
+        <p>我是北京邮电大学信息与通信工程学院博士研究生，<a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer">IntelliSensing 实验室</a>成员。</p>
+        <p>研究方向为<b>遥感多模态大模型</b>，关注多模态大语言模型在光学、SAR 与文本模态之间的理解与目标定位。代表工作 <a href="#ground3">Ground3</a> 支持给定一个光学示例、一个 SAR 示例或者只给类别名称，在光学和 SAR 影像中找出所有同类目标。</p>
       </div>
       <div class="tags">
         <span class="tag"><span data-en-only>Multimodal Large Language Models</span><span data-zh-only>多模态大语言模型</span></span>
         <span class="tag"><span data-en-only>Remote Sensing</span><span data-zh-only>遥感</span></span>
-        <span class="tag"><span data-en-only>Earth Observation</span><span data-zh-only>对地观测</span></span>
         <span class="tag"><span data-en-only>SAR</span><span data-zh-only>合成孔径雷达（SAR）</span></span>
         <span class="tag"><span data-en-only>Visual Grounding &amp; Detection</span><span data-zh-only>视觉定位与检测</span></span>
       </div>
@@ -178,10 +184,24 @@
     <section id="news">
       <h2><span data-en-only>News</span><span data-zh-only>动态</span></h2>
       <ul class="news">
-        <li><span class="date">2026.12</span><span><span class="badge">AAAI</span><span data-en-only><a href="#ground3">Ground3</a> is accepted to AAAI 2027.</span><span data-zh-only><a href="#ground3">Ground3</a> 被 AAAI 2027 接收。</span></span></li>
-        <li><span class="date">2026.02</span><span><span data-en-only>Our survey on Earth observation multimodal large language models is published in <i>Journal of Radars</i>.</span><span data-zh-only>综述《多模态对地观测大模型：架构、关键技术和未来展望》发表于《雷达学报》。</span></span></li>
-        <li><span class="date">2025.09</span><span><span data-en-only>Transferred to the Ph.D. program at BUPT.</span><span data-zh-only>在北京邮电大学转为博士研究生。</span></span></li>
-        <li><span class="date">2024.09</span><span><span data-en-only>Joined BUPT as a master's student.</span><span data-zh-only>进入北京邮电大学攻读硕士学位。</span></span></li>
+        <li><span class="date">[2026-12]</span><span><span data-en-only>One paper (<a href="#ground3">Ground3</a>) has been accepted by <b>AAAI 2027</b>.</span><span data-zh-only>一篇论文（<a href="#ground3">Ground3</a>）被 <b>AAAI 2027</b> 接收。</span></span></li>
+        <li><span class="date">[2026-02]</span><span><span data-en-only>One survey paper has been published in <i>Journal of Radars</i>.</span><span data-zh-only>一篇综述论文发表于《雷达学报》。</span></span></li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2><span data-en-only>Education</span><span data-zh-only>教育经历</span></h2>
+      <ul class="edu">
+        <li>
+          <div class="edu-main"><b><span data-en-only>Ph.D. Student</span><span data-zh-only>博士研究生</span></b>, <span data-en-only>Information and Communication Engineering</span><span data-zh-only>信息与通信工程</span></div>
+          <div class="edu-sub"><span data-en-only>Beijing University of Posts and Telecommunications</span><span data-zh-only>北京邮电大学</span></div>
+          <span class="edu-date"><span data-en-only>Sep 2025 &ndash; Present</span><span data-zh-only>2025.09 &ndash; 至今</span></span>
+        </li>
+        <li>
+          <div class="edu-main"><b><span data-en-only>Master&rsquo;s Student</span><span data-zh-only>硕士研究生</span></b>, <span data-en-only>Information and Communication Engineering (transferred to the Ph.D. program)</span><span data-zh-only>信息与通信工程（转博）</span></div>
+          <div class="edu-sub"><span data-en-only>Beijing University of Posts and Telecommunications</span><span data-zh-only>北京邮电大学</span></div>
+          <span class="edu-date"><span data-en-only>Sep 2024 &ndash; Aug 2025</span><span data-zh-only>2024.09 &ndash; 2025.08</span></span>
+        </li>
       </ul>
     </section>
 
