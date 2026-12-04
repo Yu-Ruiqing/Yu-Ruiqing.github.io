@@ -102,6 +102,8 @@
   .btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--chip); color: var(--ink); border-radius: 8px; padding: 3px 10px; font-size: 13.5px; font-weight: 600; }
   .btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
   .btn img { width: 15px; height: 15px; }
+  .btn.is-disabled { color: var(--muted); cursor: default; opacity: .75; }
+  .btn.is-disabled:hover { border-color: var(--line); color: var(--muted); }
   html.dark .btn img.mono { filter: invert(1) brightness(.85); }
 
   .res { width: 100%; border-collapse: collapse; font-size: 14.5px; }
@@ -169,12 +171,12 @@
     <section id="about">
       <h2><span data-en-only>About Me</span><span data-zh-only>个人简介</span></h2>
       <div data-en-only>
-        <p>I am a Ph.D. student at the School of Information and Communication Engineering, Beijing University of Posts and Telecommunications (BUPT), and a member of the <a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer">IntelliSensing Lab</a>. I received my B.E. degree in Communication Engineering from the School of Electronic and Information Engineering, Beijing Jiaotong University, in 2024, then joined BUPT as a master&rsquo;s student the same year and continued to the Ph.D. program in 2025. My research focuses on <b>multimodal large models for remote sensing</b>, including optical&ndash;SAR cross-modal understanding, visual grounding and object detection, and reinforcement fine-tuning of multimodal large language models. I have published papers in <b>AAAI</b> and <i>Journal of Radars</i>.</p>
-        <p>I am open to research collaborations. Feel free to reach out via email.</p>
+        <p>Hi, I am Ruiqing Yu, a Ph.D. student at Beijing University of Posts and Telecommunications (BUPT), advised by Prof. <a href="https://teacher.bupt.edu.cn/xuwenjia/zh_CN/index.htm" target="_blank" rel="noreferrer">Wenjia Xu</a> in the <a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer">IntelliSensing Lab</a>. My research focuses on <b>multimodal large language models for remote sensing</b>, including optical&ndash;SAR cross-modal understanding, visual grounding and object detection, and reinforcement fine-tuning of multimodal large language models. I have published papers at <b>AAAI</b> and <i>Journal of Radars</i>, including <a href="ground3/">Ground3</a> (AAAI 2027), which grounds objects across optical, SAR, and text references.</p>
+        <p>Before that, I received my B.E. degree in Communication Engineering from Beijing Jiaotong University in 2024. I then joined BUPT as a master&rsquo;s student and continued to the Ph.D. program in 2025.</p>
       </div>
       <div data-zh-only>
-        <p>我是北京邮电大学信息与通信工程学院博士研究生，<a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer">IntelliSensing 实验室</a>成员，2024 年本科毕业于北京交通大学电子信息工程学院通信工程专业，同年进入北京邮电大学攻读硕士学位，2025 年起攻读博士学位。研究方向为<b>遥感多模态大模型</b>，主要包括光学&ndash;SAR 跨模态理解、视觉定位与目标检测，以及多模态大语言模型的强化微调。相关成果发表于 <b>AAAI</b>、《雷达学报》等。</p>
-        <p>欢迎通过邮件交流合作。</p>
+        <p>我是于睿卿，北京邮电大学信息与通信工程学院博士研究生，师从<a href="https://teacher.bupt.edu.cn/xuwenjia/zh_CN/index.htm" target="_blank" rel="noreferrer">许文嘉</a>副教授，<a href="https://intellisensing.github.io/" target="_blank" rel="noreferrer">IntelliSensing 实验室</a>成员。研究方向为<b>遥感多模态大模型</b>，主要包括光学&ndash;SAR 跨模态理解、视觉定位与目标检测，以及多模态大语言模型的强化微调。相关成果发表于 <b>AAAI</b>、《雷达学报》等，代表工作 <a href="ground3/">Ground3</a>（AAAI 2027）可根据光学、SAR 或文本参考定位目标。</p>
+        <p>此前，我于 2024 年获得北京交通大学通信工程学士学位，同年进入北京邮电大学攻读硕士学位，2025 年起攻读博士学位。</p>
       </div>
       <div class="tags">
         <span class="tag"><span data-en-only>Multimodal Large Language Models</span><span data-zh-only>多模态大语言模型</span></span>
@@ -229,10 +231,8 @@
           </div>
           <div class="btns">
             <a class="btn" href="ground3/"><span data-en-only>Project Page</span><span data-zh-only>项目主页</span></a>
+            <span class="btn is-disabled" title="Coming soon"><img class="mono" src="ground3/static/img/icons/arxiv-logomark-small.svg" alt="">arXiv <span data-en-only>(soon)</span><span data-zh-only>（即将公开）</span></span>
             <a class="btn" href="https://github.com/IntelliSensing/Ground3" target="_blank" rel="noreferrer"><img class="mono" src="assets/icons/github.svg" alt="">GitHub</a>
-            <a class="btn" href="https://huggingface.co/BenQing2002/Ground3" target="_blank" rel="noreferrer"><img src="assets/icons/huggingface.svg" alt=""><span data-en-only>Model</span><span data-zh-only>模型</span></a>
-            <a class="btn" href="https://huggingface.co/datasets/BenQing2002/Ground3-Bench" target="_blank" rel="noreferrer"><img src="assets/icons/huggingface.svg" alt="">Ground3-Bench</a>
-            <a class="btn" href="https://modelscope.cn/models/benqing/Ground3" target="_blank" rel="noreferrer"><img src="assets/icons/modelscope-color.svg" alt="">ModelScope</a>
           </div>
         </div>
       </div>
