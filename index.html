@@ -85,9 +85,9 @@
   html.dark .badge { background: #3a2716; color: #ffb27a; }
 
   .pub > * { min-width: 0; }
-  .pub { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 20px; padding: 18px 0; border-top: 1px solid var(--line); }
+  .pub { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 24px; align-items: start; padding: 20px 0; border-top: 1px solid var(--line); }
   .pub:first-of-type { border-top: 0; padding-top: 4px; }
-  .thumb { position: relative; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #fff; aspect-ratio: 3 / 2; }
+  .thumb { position: relative; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: #fff; aspect-ratio: 720 / 486; }
   .thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
   .venue { position: absolute; left: 8px; top: 8px; background: var(--accent); color: #fff; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 6px; }
   .pub-title, .pub-title a { color: var(--ink); }
@@ -225,13 +225,9 @@
           <a class="pub-title" href="https://github.com/IntelliSensing/Ground3" target="_blank" rel="noreferrer">Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities</a>
           <div class="pub-authors"><b>Ruiqing Yu</b>, Jiancheng Pan, Yanxing Liu, Jiuniu Wang, Wenjia Xu</div>
           <div class="pub-venue">AAAI Conference on Artificial Intelligence (AAAI), 2027</div>
-          <div class="pub-desc">
-            <span data-en-only>Multimodal reference-guided grounding across optical, SAR and text references; Ground3-Bench (6,000 manually verified samples) and Ground3-160K; 76.9 / 75.6 overall F1 under visual / text references.</span>
-            <span data-zh-only>提出跨光学、SAR 与文本参考的多模态参考引导定位任务，构建 Ground3-Bench（6,000 条人工核验样本）与 Ground3-160K 训练集；视觉 / 文本参考下总体 F1 达 76.9 / 75.6。</span>
-          </div>
           <div class="btns">
-            <span class="btn is-disabled" title="Coming soon"><span data-en-only>Project Page (soon)</span><span data-zh-only>项目主页（即将公开）</span></span>
-            <span class="btn is-disabled" title="Coming soon"><img class="mono" src="assets/icons/arxiv.svg" alt="">arXiv <span data-en-only>(soon)</span><span data-zh-only>（即将公开）</span></span>
+            <span class="btn is-disabled" title="Coming soon / 即将公开"><span data-en-only>Project Page</span><span data-zh-only>项目主页</span></span>
+            <span class="btn is-disabled" title="Coming soon / 即将公开"><img class="mono" src="assets/icons/arxiv.svg" alt="">arXiv</span>
             <a class="btn" href="https://github.com/IntelliSensing/Ground3" target="_blank" rel="noreferrer"><img class="mono" src="assets/icons/github.svg" alt="">GitHub</a>
           </div>
         </div>
@@ -243,10 +239,6 @@
           <div class="pub-title"><a data-en-only href="https://radars.ac.cn/en/article/doi/10.12000/JR25088" target="_blank" rel="noreferrer">A Survey on Earth Observation Multimodal Large Language Models: Framework, Core Technologies, and Future Perspectives</a><a data-zh-only href="https://radars.ac.cn/cn/article/doi/10.12000/JR25088" target="_blank" rel="noreferrer">多模态对地观测大模型：架构、关键技术和未来展望</a></div>
           <div class="pub-authors">Wenjia Xu, <b>Ruiqing Yu</b>, Minghao Xue, Xueyi Wang, Yuanben Zhang, Zhiwei Wei, Zhe Zhang, Mugen Peng, Yirong Wu</div>
           <div class="pub-venue"><span data-en-only>Journal of Radars</span><span data-zh-only>雷达学报</span>, 2026, 15(1): 361&ndash;386</div>
-          <div class="pub-desc">
-            <span data-en-only>A comprehensive survey of Earth observation MLLMs, covering architectures, training strategies, benchmark tasks and future research directions.</span>
-            <span data-zh-only>系统梳理多模态对地观测大模型的架构、训练策略、基准任务与未来研究方向。</span>
-          </div>
           <div class="btns">
             <a class="btn" href="https://radars.ac.cn/en/article/doi/10.12000/JR25088" target="_blank" rel="noreferrer"><span data-en-only>Paper</span><span data-zh-only>英文版</span></a>
             <a class="btn" href="https://radars.ac.cn/cn/article/doi/10.12000/JR25088" target="_blank" rel="noreferrer">中文版</a>
